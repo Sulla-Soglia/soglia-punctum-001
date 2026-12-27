@@ -44,8 +44,7 @@
     },
     {
       "identifier": "https://soglia.trelune.dev/",
-      "relation": "isPartOf",
-      "resource_type": "publication-periodical"
+      "relation": "isPartOf"
     }
   ]
 }

@@ -2,6 +2,8 @@
 
 **Sulla Soglia** · ISSN 3131-7952 · soglia.trelune.dev
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25698545.svg)](https://doi.org/10.5281/zenodo.25698545)
+
 > *Le punctum d'une photo, c'est ce hasard qui, en elle, me point.*
 > — Roland Barthes, *La chambre claire*
 
