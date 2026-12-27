@@ -118,7 +118,7 @@ Barthes 在《La chambre claire》裡說：punctum 是照片裡那個刺到我�
 
 *Césure : elle quitte la chambre.*
 *Éclosion : elle se retourne dans l'escalier.*
-*Le même geste, dans le même corps, à douze heures d'intervalle.*
+*Le même geste, dans le même corps, à deux heures d'intervalle.*
 
 ---
 
